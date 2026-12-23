@@ -3,7 +3,6 @@ Main menu/Run/Debug: F11
 Main menu/Run/Stop: F12
 Main menu/Git/VCS Group/Git/Compare with Branch: Ctrl + Shift + S
 Main menu/Window/Editor Tabs/Editor Close Actions/Close Tab: Ctrl + W
-Other/Incremental Search: Ctrl + F
-Main menu/Edit/Find/Replace: Ctrl + F
+Main menu/Edit/Find/Find: Ctrl + F
 Main menu/Code/Comment Actions/Comment with Line Comment: Ctrl + Shift + C
 Main menu/Code/Code Formatting Actions/Optimize Imports: Ctrl + Shift + O
